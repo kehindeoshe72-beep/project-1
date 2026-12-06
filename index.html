@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TGCN</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<noscript>This website requires JavaScript to use navigation and account features.</noscript>
+<div class="app">
+  <section class="screen active" id="welcome">
+    <h1><span>Welcome</span><span>to</span><span>TGCN</span></h1>
+    <button class="pill" data-go="signup1">Create account</button>
+    <button class="pill" data-go="signin">Sign-In</button>
+  </section>
+  <section class="screen" id="signup1">
+    <div class="logo-tab">TGCN</div>
+    <div class="form">
+      <p class="hint">Fill form correctly</p>
+      <input class="pill" id="su-name" placeholder="Full name" autocomplete="name">
+      <input class="pill" id="su-dob" placeholder="Birth-Date" onfocus="this.type='date'" onblur="if(!this.value)this.type='text'">
+      <input class="pill" id="su-class" placeholder="Class">
+      <div class="error" id="err1"></div>
+      <button class="arrow" id="next1" aria-label="Next"><svg viewBox="0 0 68 40"><path d="M0 14h40V0l28 20-28 20V26H0z"/></svg></button>
+    </div>
+  </section>
+  <section class="screen" id="signup2">
+    <div class="logo-tab">TGCN</div>
+    <div class="form">
+      <input class="pill" id="su-email" type="email" placeholder="E-mail add." autocomplete="email">
+      <p class="hint">Create Password</p>
+      <input class="pill" id="su-pass" type="password" placeholder="Password" autocomplete="new-password">
+      <input class="pill" id="su-pass2" type="password" placeholder="Confirm password" autocomplete="new-password">
+      <div class="error" id="err2"></div>
+      <button class="link-btn" id="do-signup">Sign-up</button>
+    </div>
+  </section>
+  <section class="screen" id="signin">
+    <div class="logo-tab">TGCN</div>
+    <div class="form" style="justify-content:center">
+      <input class="pill" id="si-name" placeholder="Full name" autocomplete="name">
+      <input class="pill" id="si-pass" type="password" placeholder="Password" autocomplete="current-password">
+      <div class="error" id="err3"></div>
+      <button class="link-btn" id="do-signin">Sign-in</button>
+    </div>
+  </section>
+  <section class="screen" id="home">
+    <div class="topbar"><span class="brand">TGCN</span><button class="hamburger" aria-label="Open menu" data-menu="open"><i></i><i></i><i></i></button></div>
+    <div class="home-body">
+      <div class="img-box"><img src="school11.jfif" alt="TGCN school building" onerror="this.style.display='none';this.parentElement.classList.add('image-missing')"></div>
+      <div class="img-box"><img src="school12.jfif" alt="TGCN school building" onerror="this.style.display='none';this.parentElement.classList.add('image-missing')"></div>
+      <div class="img-box"><img src="school13.jfif" alt="TGCN school building" onerror="this.style.display='none';this.parentElement.classList.add('image-missing')"></div>
+      <h2>Our Vision</h2><br>
+      <div class="vision">"To become a globally recognised centre of academic excellence, moral integrity, innovation, and leadership development, raising a generation of intellectually sound, morally upright, and socially responsible individuals who will transform society and shape the future of humanity."<br><br>
+1. Excellence Vision: To raise academically outstanding students equipped with the knowledge, discipline, and skills to excel in a competitive world.<br><br>
+2. Leadership Vision: To nurture visionary leaders, critical thinkers, and responsible citizens who will positively influence their generation.<br><br>
+3. Innovation Vision: To become a leading institution that inspires creativity, technological innovation, and lifelong learning.<br><br>
+4. Transformational Vision: To build a generation of young people who will become agents of positive change, national development, and global transformation.<br><br>
+"To become one of Africa's leading educational institutions, producing world-class scholars, exceptional innovators, visionary leaders, and nation-builders who will redefine the future of education and humanity."</div>
+    </div>
+    <div class="footer"><b>C</b><span>2026/2027</span></div>
+  </section>
+  <section class="screen" id="page">
+    <div class="topbar"><span class="brand">TGCN</span><button class="hamburger" aria-label="Open menu" data-menu="open"><i></i><i></i><i></i></button></div>
+    <div class="page-body"><h2 id="page-title"></h2><p id="page-text"></p></div>
+    <div class="footer"><b>C</b><span>2026/2027</span></div>
+  </section>
+  <div class="menu" id="menu">
+    <div class="strip"><button class="close" aria-label="Close menu" data-menu="close">&times;</button></div>
+    <nav>
+      <a data-page="home">Home</a>
+      <a data-page="about">About Us</a>
+      <a data-page="news">News &amp; events</a>
+      <a data-page="academics">Academics</a>
+      <a data-page="contacts">Contacts</a>
+    </nav>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
